@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------
+   Custom Variables
+------------------------ */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+  --primary: 222.2 47.4% 11.2%;
+  --primary-foreground: 210 40% 98%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  --primary: 210 40% 98%;
+  --primary-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 217.2 32.6% 17.5%;
+}
+
+/* ------------------------
+   Base Styles
+------------------------ */
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Inter', sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  color: #fff;
+}
+
+p {
+  color: rgba(255,255,255,0.85);
+}
+
+/* ------------------------
+   Custom Utilities
+------------------------ */
+.gradient-title {
+  background: linear-gradient(90deg,#ffffff 0%,#f2f4ff 40%,#e6ecff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-glow {
+  text-shadow: 0 1px 0 rgba(0,0,0,0.25),0 4px 24px rgba(255,255,255,0.12);
+}
+
+.text-muted {
+  color: rgba(255,255,255,0.78);
+}
+
+.highlight {
+  color: #ffffff;
+  font-weight: 700;
+}
